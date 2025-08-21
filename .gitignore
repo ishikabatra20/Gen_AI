@@ -1,0 +1,11 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore the actual API key file
+config/
+config/constants.js
+
+# Ignore any output directory (if you generate results/logs here)
+Output/
+
+src/DAY1/Day1_references.md
