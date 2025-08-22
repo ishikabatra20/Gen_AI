@@ -6,15 +6,22 @@ This is a beginner-friendly project where I’m learning how to interact with Go
 
 ## 📁 Project Structure
 
+
+
 GENAI/
 │
-├── day1/
-│   ├── basicChat.js              # Predefined static conversation
-│   ├── chatWithMemory.js         # User-interactive chat with memory (custom History array)
-│   ├── chatUsingSession.js       # Uses ai.chats.create() for session-based chat
+├── src/
+│   ├── day1/
+│   │   ├── basicChat.js              # Predefined static conversation
+│   │   ├── chatWithMemory.js         # User-interactive chat with memory (custom History array)
+│   │   ├── chatUsingSession.js       # Uses ai.chats.create() for session-based chat
 │
-├── config/
-│   └── constants.js              # API key and other config values
+│   ├── day2/
+│   │   ├── catPersonaChat.js         # Chat with a cat persona named Nemo
+│   │   ├── dsaInstructorBot.js       # DSA-specific instructor persona
+│
+│   └── config/
+│       └── constants.js              # API key and other config values
 │
 ├── .gitignore
 ├── package.json
