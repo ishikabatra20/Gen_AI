@@ -15,15 +15,19 @@ GENAI/
 │   │   ├── basicChat.js              # Predefined static conversation
 │   │   ├── chatWithMemory.js         # User-interactive chat with memory (custom History array)
 │   │   ├── chatUsingSession.js       # Uses ai.chats.create() for session-based chat
-│
+│   │
 │   ├── day2/
 │   │   ├── catPersonaChat.js         # Chat with a cat persona named Nemo
 │   │   ├── dsaInstructorBot.js       # DSA-specific instructor persona
+│   │
+│   ├── day3/
+│   │   ├── AiAgent.js                # AI agent logic
 │
-│   └── config/
-│       └── constants.js              # API key and other config values
+├── config/
+│   └── constants.js                  # API key and other config values
 │
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
 └── README.md
+

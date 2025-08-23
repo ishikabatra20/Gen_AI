@@ -8,6 +8,6 @@ config/constants.js
 # Ignore any output directory (if you generate results/logs here)
 Output/
 
-src/DAY1/Day1_references.md
+# src/DAY1/Day1_references.md
 
-src/DAY2/day2reference.md
+# src/DAY2/day2reference.md
